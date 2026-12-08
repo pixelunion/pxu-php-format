@@ -12,6 +12,6 @@
       "test": "./vendor/bin/phpunit --bootstrap ./PixelUnion/Tests/bootstrap.php ./PixelUnion/Tests/AllSniffs.php"
     },
     "require-dev": {
-        "phpunit/phpunit": "^7.0"
+        "phpunit/phpunit": "^8.5"
     }
 }
